@@ -5,6 +5,12 @@ permalink: /people/
 author_profile: true
 ---
 
+<div style="text-align: center; margin-bottom: 30px;">
+  <img src="/_data/people.jpg"
+       alt="Lab Members"
+       style="width: 100%; max-width: 800px; border-radius: 8px;">
+</div>
+
 ## Professor
 **Kyungeun Lee**  
 Assistant Professor, Inha University  
@@ -32,6 +38,7 @@ For detailed information, please refer to the **CV** and **Google Scholar** link
 
 
 ---
+
 
 ## MS Students 
 
