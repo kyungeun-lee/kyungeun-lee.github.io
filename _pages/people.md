@@ -6,7 +6,7 @@ author_profile: true
 ---
 
 <div style="text-align: center; margin-bottom: 30px;">
-  <img src="{{ '/_data/people.jpg' | relative_url }}"
+  <img src="{{ '/images/people.jpg' | relative_url }}"
        alt="Lab Members"
        style="width: 100%; max-width: 800px;">
 </div>
